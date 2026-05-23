@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Personal config (never commit real asset data)
+.env
+src/data/userConfig.ts
+
+# Misc
+*.local
